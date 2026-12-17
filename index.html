@@ -12,10 +12,31 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤯</text></svg>" />
-    <script type="module" crossorigin src="./assets/index-dImVEf7n.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CFQQf1Ek.css">
+    <script type="module" crossorigin src="./assets/index-DXH3kTQG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DgC6zpoX.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="boot" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;padding:24px;text-align:center">
+        <div style="font-size:44px">🤯</div>
+        <div style="font-weight:800;font-size:20px;color:#4c1d95">خمنها بالإيموجي</div>
+        <div id="boot-msg" style="font-size:15px;color:#555">جاري تحميل اللعبة…</div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var t = setTimeout(function () {
+          var b = document.getElementById('boot');
+          if (!b) return;
+          b.innerHTML =
+            '<div style="font-size:44px">📡</div>' +
+            '<div style="font-weight:800;font-size:20px;color:#4c1d95;margin-top:8px">تعذر تحميل اللعبة على هذا الاتصال</div>' +
+            '<div style="font-size:15px;color:#555;margin-top:8px;max-width:420px">تأكد من اتصالك بالإنترنت، أو جرّب شبكة أخرى، ثم أعد المحاولة.</div>' +
+            '<button onclick="location.reload()" style="margin-top:16px;border:0;border-radius:14px;padding:14px 28px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(135deg,#7c3aed,#2563eb);cursor:pointer">إعادة المحاولة</button>';
+        }, 12000);
+        window.addEventListener('load', function () { setTimeout(function () { clearTimeout(t) }, 100) });
+      })();
+    </script>
+    <noscript><div style="padding:24px;font-family:system-ui;text-align:center">تحتاج تفعيل JavaScript لتشغيل اللعبة.</div></noscript>
   </body>
 </html>
